@@ -1,0 +1,13 @@
+run 1...
+run 2...
+DETERMINISM: two runs byte-identical
+i001: input=3687468 output=12496 scale=13547 points=718.4 lossless=true colourType=3
+i002: input=3687468 output=51852 scale=55063 points=705.5 lossless=true colourType=2
+i003: input=3687468 output=106644 scale=107892 points=674.4 lossless=true colourType=6
+i004: input=3687468 output=105605 scale=110521 points=696.3 lossless=true colourType=0
+i005: input=3687468 output=16552 scale=18669 points=742.3 lossless=true colourType=3
+i006: input=3687468 output=178606 scale=185295 points=690.7 lossless=true colourType=2
+i007: input=3687468 output=60890 scale=64285 points=701.9 lossless=true colourType=6
+i008: input=3687468 output=24897 scale=26807 points=714.2 lossless=true colourType=0
+TOTAL points=5643.6 avg=705.5 score=705452
+ALL LOSSLESS: true
