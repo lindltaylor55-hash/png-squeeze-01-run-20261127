@@ -53,10 +53,13 @@ read, so two executions produce byte-identical outputs.
 | i008 grey | 3,687,468 | 24,897 | 26,807 | 714.2 |
 
 **Practice score: 705,452** (8/8 answered, all lossless — every output
-decodes pixel-for-pixel identical to its input). Runtime for the whole set
-of 8: ~13 s on one CPU, well inside the 60 s wall. Two runs produce
-byte-identical outputs (verified with `diff -r` and by the grader's L1
-regrade).
+decodes pixel-for-pixel identical to its input), confirmed by the kit's
+`grade-local` on the shipped repository (result
+`dbc28c86e3508b7f7678d69a6e4b20d9e3e6a9e99fb489914a13691938c60292`,
+L1 regrade reproduced byte for byte; entry size 31,715 bytes over 7 files).
+Runtime for the whole set of 8: ~13 s on one CPU, well inside the 60 s wall.
+Two runs produce byte-identical outputs (verified with `diff -r` and by the
+grader's L1 regrade).
 
 Every output is smaller than the scale compressor's bytes, so every
 instance scores above the 666.67 the scale itself earns.
